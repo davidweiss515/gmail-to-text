@@ -1,1 +1,11 @@
-{ "name": "gmail-to-text", "main": "src/index.js", "compatibility_date": "2026-11-01" }
+{
+  "name": "gmail-to-text",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "keep_vars": true,
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": true },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "gmail-to-text", "database_id": "294b1eb3-a34d-436c-bc81-29fe8081fed9" }
+  ]
+}
